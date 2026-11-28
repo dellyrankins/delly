@@ -781,6 +781,467 @@ https://amg00627-amg00627c8-rakuten-uk-4801.playouts.now.amagi.tv/720p/index.m3u
 
 
 
+
+
+
+
+
+
+
+**********************RADIO**********************************************************************
+#EXTINF:-1  group-title="RADIO",CA | CHRY VIBE 105.5 – 105.5 FM – Toronto
+https://ice7.securenetsystems.net/CHRY
+#EXTINF:-1  group-title="RADIO",CA | CKFG G98.7 FM – 98.7 FM – Toronto
+https://ice64.securenetsystems.net/CKFG?playSessionID=EE426E1D-A953-753E-41243C1C006FCA0D
+#EXTINF:-1  group-title="RADIO",CA | Tambrin 92.7 FM – Scarborough
+https://ice42.securenetsystems.net/TAMBRIN
+#EXTINF:-1  group-title="RADIO",US | POWERHITZ.COM - #1 For R&B
+http://live.powerhitz.com:80/realrnb?fromyp=true
+#EXTINF:-1  group-title="RADIO",US | Play Urban
+http://live.playradio.org:9090/UrbanHD
+#EXTINF:-1  group-title="RADIO",CA | BeatsRadio.ca | Canada's EDM Station
+http://satcom.rfchosting.ca:8150/beatsradiomobile
+#EXTINF:-1  group-title="RADIO",CA | CKWY Hot 93.7 FM
+https://newcap.leanstream.co/CKWYFM
+#EXTINF:-1  group-title="RADIO",CA | CKFM 99.9 Virgin Radio Toronto
+https://playerservices.streamtheworld.com/api/livestream-redirect/CKFMFM_SC
+#EXTINF:-1  group-title="RADIO",CA | KiSS 92.5 Toronto
+http://rogers-hls.leanstream.co:8000/rogers/tor925.stream/48k/playlist.m3u8
+#EXTINF:-1  group-title="RADIO",CA | FLOW 103 – London – CA-ON
+https://ais-sa3.cdnstream1.com/1668_128
+#EXTINF:-1  group-title="RADIO",CA | CHUM 104.5 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/CHUMFMAAC_SC
+#EXTINF:-1  group-title="RADIO",CA | CHFI 98.1 FM
+https://rogers-hls.leanstream.co/rogers/tor981.stream/playlist.m3u8
+#EXTINF:-1  group-title="RADIO",CA | Hits Music Radio – Toronto
+https://hitsmusicradio.out.airtime.pro/hitsmusicradio_b
+#EXTINF:-1  group-title="RADIO",LOVETIMES | Romantic Music Hits
+http://c15.radioboss.fm:8152/autodj	
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart The Beatles Now And Then
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10023/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Country 2000's
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10027/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Bluestown
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10029/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Southern Rock Ride
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10053/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart 80's Rock Ride
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10054/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Minivan Rock
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10055/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Doo-Wop
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10058/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Classic Hard Rock
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10068/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Yee Yee Radio
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10082/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Magic (M�sica en Ingles y Espa�ol)
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10085/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Mega
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10087/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Retro En Espa�ol
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10089/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart ALT X
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10098/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Cross Country
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10164/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Hip-Hop 2000's
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10170/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Casey Kasem's Classic American Top 40 (90's & 2000's)
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10423/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Trending Pop Top 20
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10479/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Trending Hip-Hop Top 20
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10484/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Trending Country Top 20
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10485/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Rick Dees Weekly Top 40
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10599/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Classic Rick Dees Weekly Top 40 (80's 90's & 2000's)
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc10600/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart PRIDE Radio
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc3949/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Smooth Jazz
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4242/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Today's Mix
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4409/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Soft Rock
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4414/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Country
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4418/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Hit Nation
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4422/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Classic Rock
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4426/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart R&B Jams
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4433/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Country Classics
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4435/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Cool Oldies (70's & 80's)
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4439/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Rock Nation
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4443/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart ALT Radio
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4447/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Rumba
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4451/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Big Classic Hits (70's 80's & 90's)
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4455/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart New Country
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4712/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Real Oldies (60's & 70's)
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4717/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Chill Jams
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4719/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart WiLD
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4722/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Mix Nation
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4776/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart American Top 40
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4802/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Delilah
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4846/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Slippery When Wet
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4858/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Pop Top 20
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4878/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Country Top 20
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4882/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Hip-Hop Top 20
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4886/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Rock Top 20
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4932/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart R&B Top 20
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc4940/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Sunny Radio
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc5014/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart 80's
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc5060/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Trancid
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc5144/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart British Invasion
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc5708/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Evolution
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc5953/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Real Fun Beach Radio
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6221/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Full Metal Jackie
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6225/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Smells Like the 90's
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6437/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart The iHeartRadio Countdown
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6455/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Sweat Hotel with Keith Sweat
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6529/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Casey Kasem's Classic American Top 40 (70's & 80's)
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6545/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart After MidNite
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6563/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart One Hit Wonders
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6669/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Coffee Shop Radio
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6698/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Fly Nation (Classic Hip-Hop)
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6732/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Forever Disco
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6755/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Country Top 30
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6760/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Rat Pack Radio
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6784/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Reggae
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6788/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Love Songs Radio
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6790/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart 70's Rock Ride
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6803/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Lite Rock
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6830/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart 90's
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6834/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Country 80's
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6836/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Red Dirt Radio
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6842/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart 70's
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6843/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart 2000's Y2K
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6850/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Country Outlaws
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6851/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Country 90's
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6870/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart 60's
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6873/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart The Vinyl Experience
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6878/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart 50's
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6882/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Bluegrass
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6892/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Crook & Chase Countdown
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6921/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Dance Nation 90's
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6946/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart ALT Rewind
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6950/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Caf�
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6951/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Punk Tacos
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6954/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Classic Funk
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc6955/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart El Patron
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7004/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Vinyl Classic Rock
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7078/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Vinyl Jazz
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7079/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Classic Soul
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7120/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Indie Radio
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7189/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Fiesta Latina
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7191/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Salsa Bemb�
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7192/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Beso
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7193/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Cardio Mix
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7250/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Jam Bands
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7278/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart PRIDE Radio Flashback
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7304/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Enrique Santos Morning Show
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7349/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Power
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7360/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Mix Rewind
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7361/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Kiss Radio
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7362/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Women of iHeartCountry
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7367/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Freestyle
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7368/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Broadway
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7378/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Throwbacks (Classic Hip-Hop and R&B)
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7397/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Rock Drive
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7402/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Pop Drive
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7403/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Reggaeton Vieja Escuela
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7427/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart ALT 2K
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7727/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Motown Sounds
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7801/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Country Love Songs
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7803/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Black Jazz & Blues
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7804/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Lost 80's
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc7934/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart The Breeze
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc8143/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart 2010's
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc8478/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart La Preciosa
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc8624/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Country Favorites
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc8625/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart The Brew
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc8626/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Yacht Rock Radio
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc8681/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Pop Rocks
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc8842/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart K-Pop Radio
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc9003/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Emo Nation
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc9380/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Nu Metal Radio
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc9483/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Blues Hits Radio
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc9567/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Radio Tejano
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc9622/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Deep Cuts
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc9652/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Hip-Hop 50 Radio
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc9717/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Freeform Radio
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc9719/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Pop Rewind
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc9756/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart ALT Top 20
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc9759/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Jazz Top 20
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc9761/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Dance Top 20
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc9762/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Latino Top 20
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc9763/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Regional Mexican Top 20
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc9911/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Tropical Top 20
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc9912/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Jazz Classics
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc9918/hls.m3u8
+#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Chill Beats Radio
+#EXTVLCOPT:network-caching=1000
+https://stream.revma.ihrhls.com/zc9959/hls.m3u8
+
+
+
+
+
+
+
+
+
+
+
 **********************************************USA***********************************************************************
 #EXTINF:-1  tvg-id="AandE.us" tvg-logo="https://tlgrm.re/images/a-and-e-us.png" group-title="US - Entertainment",US | A&E
 http://kstv.us:8080/live/W1u1WuPV6X/3552002751/15966.ts
@@ -1360,9 +1821,12 @@ http://kstv.us:8080/live/W1u1WuPV6X/3552002751/12546.ts
 
 
 
+
+
+
 ***************************************************BLACK ENT*********************************************************
-#EXTINF:-1 tvg-id="bet.ca" tvg-logo="https://go4.pw/EUROPE/FRANCE/BET1.png" group-title="CA PREMIUM",BET
-http://watchall.live/live/MAGD919586/MAGF739K48/513531.ts
+#EXTINF:-1 tvg-id="bet.ca" tvg-logo="https://go4.pw/EUROPE/FRANCE/BET1.png" group-title="BLACK ENT",BET
+http://kstv.us:8080/live/W1u1WuPV6X/3552002751/22566.ts
 #EXTINF:-1 tvg-id="StashTVBlackStories.us" tvg-name="Stash TV Black Stories" tvg-logo="https://stash.tv/favicon.ico" group-title="BLACK ENT",Stash TV Black Stories
 https://amg01720-amg01720c1-klowdtv-us-4664.playouts.now.amagi.tv/ts-us-w2-n1/playlist/amg01720-filmhub-stashtvblackstories-klowdtvus/cb5435176570668b84cb3763cef046a1f9591fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87eb141453c5728cfffe729a2c05616b7db083429b56a062a866a68ac39437ed0e21f48a238b6720a5aa82a66443d80b846ac7356db80148b61299bce8c37683f03409a5e5afba358b1ebb25e13dc6da6b21455c62610ef9f43c8821da688d50e9b5ed270a7169495f88d85418687f3d3986d935cb6f3bf1fe3e25ab28b3b95db94683d9d03502c7c7bc7d35e7ad35efc2a6d53eaebc3ff44f216dc8026801a58d3c43fc7e642e249b808aaf15aafa3f9ad2ad6a137a62903088e9fc7a5f52132af6ff4e88cb71050cfc4463d2fa31cd916197f507cee34fd3820697dee1587c95757e19c408994b182a0848258932bdec8ce555c28414e0b188f51ae9b228e678d38e0f91a2f584253beda7bf0c6880e7e3214c6b757da454fe29b93d58b477beb700b56ed57dc592e65d87b392fb263aacc7c24a20e3ea81971bb543c8b47bc9f29f6acd4ac4618bdccc84ffa20bee05e9ca64cf9236c1931b2f42d4d4c032883b9285e660bb62f8ee4c3ef730617ffb79caeb234163379460242db98a41afda9cf261a1ac42956437c02189b0196249f37400e2ac609c0ee6e5080152a39e9b7353f093c76a913642b60acf684b7c19883d499b78b257037929e9b/30/1280x720_3000140/index.m3u8
 #EXTINF:-1 tvg-id="AfroLandAfrican" tvg-name="AfroLand African" tvg-logo="" group-title="BLACK ENT",AfroLand African
@@ -1413,6 +1877,10 @@ https://amg02784-amg02784c1-distrotv-latam-5650.playouts.now.amagi.tv/playlist/a
 https://livevideo.vedge.infomaniak.com/livecast/ik:bblackclassik/manifest.m3u8
 #EXTINF:-1 tvg-id="BBLACKAfrica.fr" tvg-name="BBLACK! AFRICA" tvg-logo="https://bblack.africa/favicon.ico" group-title="BLACK ENT",BBLACK! AFRICA
 https://livevideo.vedge.infomaniak.com/livecast/ik:bblackafrica/manifest.m3u8
+
+
+
+
 
 
 
@@ -1523,458 +1991,6 @@ https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68800f0c4033
 https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68800806996f1a2fb393a6e5/?X-Plex-Token=JZL8WeXxv5bJxmbAQE6f
 #EXTINF:-1 channel-id="647f8d22a2fc3fadb4721685-68800a594033a6a442ad9237" tvg-id="647f8d22a2fc3fadb4721685-68800a594033a6a442ad9237" tvg-chno="" tvg-name="XITE Siempre Latino" tvg-logo="https://provider-static.plex.tv/epg/cms/production/35a1d7e4-caa3-477a-b813-90d23a756a16/xitesiemprelatino_logo_light_-_Arlette_FiranRDX.png" group-title="MUSIC",XITE Siempre Latino
 https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68800a594033a6a442ad9237/?X-Plex-Token=JZL8WeXxv5bJxmbAQE6f
-
-
-
-
-
-
-
-
-**********************RADIO**********************************************************************
-#EXTINF:-1  group-title="RADIO",CA | CHRY VIBE 105.5 – 105.5 FM – Toronto
-https://ice7.securenetsystems.net/CHRY
-#EXTINF:-1  group-title="RADIO",CA | CKFG G98.7 FM – 98.7 FM – Toronto
-https://ice64.securenetsystems.net/CKFG?playSessionID=EE426E1D-A953-753E-41243C1C006FCA0D
-#EXTINF:-1  group-title="RADIO",CA | Tambrin 92.7 FM – Scarborough
-https://ice42.securenetsystems.net/TAMBRIN
-#EXTINF:-1  group-title="RADIO",US | POWERHITZ.COM - #1 For R&B
-http://live.powerhitz.com:80/realrnb?fromyp=true
-#EXTINF:-1  group-title="RADIO",US | Play Urban
-http://live.playradio.org:9090/UrbanHD
-#EXTINF:-1  group-title="RADIO",CA | BeatsRadio.ca | Canada's EDM Station
-http://satcom.rfchosting.ca:8150/beatsradiomobile
-#EXTINF:-1  group-title="RADIO",CA | CKWY Hot 93.7 FM
-https://newcap.leanstream.co/CKWYFM
-#EXTINF:-1  group-title="RADIO",CA | CKFM 99.9 Virgin Radio Toronto
-https://playerservices.streamtheworld.com/api/livestream-redirect/CKFMFM_SC
-#EXTINF:-1  group-title="RADIO",CA | KiSS 92.5 Toronto
-http://rogers-hls.leanstream.co:8000/rogers/tor925.stream/48k/playlist.m3u8
-#EXTINF:-1  group-title="RADIO",CA | FLOW 103 – London – CA-ON
-https://ais-sa3.cdnstream1.com/1668_128
-#EXTINF:-1  group-title="RADIO",CA | CHUM 104.5 FM
-https://playerservices.streamtheworld.com/api/livestream-redirect/CHUMFMAAC_SC
-#EXTINF:-1  group-title="RADIO",CA | CHFI 98.1 FM
-https://rogers-hls.leanstream.co/rogers/tor981.stream/playlist.m3u8
-#EXTINF:-1  group-title="RADIO",CA | Hits Music Radio – Toronto
-https://hitsmusicradio.out.airtime.pro/hitsmusicradio_b
-#EXTINF:-1  group-title="RADIO",LOVETIMES | Romantic Music Hits
-http://c15.radioboss.fm:8152/autodj	
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart The Beatles Now And Then
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10023/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Country 2000's
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10027/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Bluestown
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10029/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Southern Rock Ride
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10053/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart 80's Rock Ride
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10054/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Minivan Rock
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10055/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Doo-Wop
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10058/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Classic Hard Rock
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10068/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Yee Yee Radio
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10082/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Magic (M�sica en Ingles y Espa�ol)
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10085/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Mega
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10087/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Retro En Espa�ol
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10089/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart ALT X
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10098/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Cross Country
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10164/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Hip-Hop 2000's
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10170/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Casey Kasem's Classic American Top 40 (90's & 2000's)
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10423/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Trending Pop Top 20
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10479/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Trending Hip-Hop Top 20
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10484/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Trending Country Top 20
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10485/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Rick Dees Weekly Top 40
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10599/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Classic Rick Dees Weekly Top 40 (80's 90's & 2000's)
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc10600/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart PRIDE Radio
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc3949/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Smooth Jazz
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4242/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Today's Mix
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4409/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Soft Rock
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4414/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Country
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4418/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Hit Nation
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4422/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Classic Rock
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4426/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart R&B Jams
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4433/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Country Classics
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4435/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Cool Oldies (70's & 80's)
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4439/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Rock Nation
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4443/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart ALT Radio
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4447/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Rumba
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4451/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Big Classic Hits (70's 80's & 90's)
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4455/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart New Country
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4712/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Real Oldies (60's & 70's)
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4717/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Chill Jams
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4719/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart WiLD
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4722/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Mix Nation
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4776/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart American Top 40
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4802/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Delilah
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4846/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Slippery When Wet
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4858/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Pop Top 20
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4878/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Country Top 20
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4882/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Hip-Hop Top 20
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4886/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Rock Top 20
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4932/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart R&B Top 20
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc4940/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Sunny Radio
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc5014/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart 80's
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc5060/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Trancid
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc5144/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart British Invasion
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc5708/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Evolution
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc5953/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Real Fun Beach Radio
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6221/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Full Metal Jackie
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6225/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Smells Like the 90's
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6437/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart The iHeartRadio Countdown
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6455/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Sweat Hotel with Keith Sweat
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6529/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Casey Kasem's Classic American Top 40 (70's & 80's)
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6545/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart After MidNite
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6563/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart One Hit Wonders
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6669/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Coffee Shop Radio
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6698/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Fly Nation (Classic Hip-Hop)
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6732/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Forever Disco
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6755/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Country Top 30
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6760/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Rat Pack Radio
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6784/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Reggae
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6788/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Love Songs Radio
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6790/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart 70's Rock Ride
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6803/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Lite Rock
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6830/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart 90's
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6834/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Country 80's
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6836/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Red Dirt Radio
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6842/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart 70's
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6843/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart 2000's Y2K
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6850/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Country Outlaws
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6851/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Country 90's
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6870/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart 60's
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6873/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart The Vinyl Experience
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6878/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart 50's
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6882/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Bluegrass
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6892/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Crook & Chase Countdown
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6921/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Dance Nation 90's
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6946/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart ALT Rewind
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6950/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Caf�
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6951/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Punk Tacos
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6954/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Classic Funk
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc6955/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart El Patron
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7004/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Vinyl Classic Rock
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7078/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Vinyl Jazz
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7079/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Classic Soul
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7120/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Indie Radio
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7189/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Fiesta Latina
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7191/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Salsa Bemb�
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7192/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Beso
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7193/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Cardio Mix
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7250/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Jam Bands
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7278/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart PRIDE Radio Flashback
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7304/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Enrique Santos Morning Show
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7349/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Power
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7360/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Mix Rewind
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7361/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Kiss Radio
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7362/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Women of iHeartCountry
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7367/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Freestyle
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7368/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Broadway
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7378/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Throwbacks (Classic Hip-Hop and R&B)
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7397/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Rock Drive
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7402/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Pop Drive
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7403/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Reggaeton Vieja Escuela
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7427/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart ALT 2K
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7727/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Motown Sounds
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7801/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Country Love Songs
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7803/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Black Jazz & Blues
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7804/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Lost 80's
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc7934/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart The Breeze
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc8143/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart 2010's
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc8478/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart La Preciosa
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc8624/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Country Favorites
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc8625/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart The Brew
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc8626/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Yacht Rock Radio
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc8681/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Pop Rocks
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc8842/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart K-Pop Radio
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc9003/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Emo Nation
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc9380/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Nu Metal Radio
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc9483/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Blues Hits Radio
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc9567/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Radio Tejano
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc9622/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Deep Cuts
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc9652/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Hip-Hop 50 Radio
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc9717/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Freeform Radio
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc9719/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Pop Rewind
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc9756/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart ALT Top 20
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc9759/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Jazz Top 20
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc9761/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Dance Top 20
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc9762/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Latino Top 20
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc9763/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Regional Mexican Top 20
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc9911/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Tropical Top 20
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc9912/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Jazz Classics
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc9918/hls.m3u8
-#EXTINF:0 group-title="RADIO" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/iheart.jpeg?raw=true" tvg-id="Music.Dummy.us",iHeart Chill Beats Radio
-#EXTVLCOPT:network-caching=1000
-https://stream.revma.ihrhls.com/zc9959/hls.m3u8
-
 
 
 
